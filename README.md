@@ -2,40 +2,49 @@
 
 **Learn English. Speak in Real Life. Level Up.**
 
-O‘zbek tilida tushuntiradigan, ingliz tilini boshidan o‘rganish uchun bosqichma-bosqich web-ilova. Hozirgi GitHub Pages MVP’da A0–A2 bo‘yicha 17 ta tahrirlanadigan namuna dars, to‘rt ko‘nikmali mashq oqimi va alohida lug‘at takrorlash sahifasi bor. B1–B2 xaritada keyingi bosqich sifatida turadi; ularning darslari hali yozilmagan.
+Local-first English learning web app for Uzbek-speaking beginners. Uses HTML, CSS, vanilla JavaScript, browser storage and Web Speech APIs. No backend, account, paid API or build step.
 
-## Windows 11’da ishga tushirish
+## Learning path included
 
-1. ZIP faylni yuklab, papkaga chiqaring.
-2. Python o‘rnatilgan bo‘lsa, START-WINDOWS.bat faylini ikki marta bosing.
-3. Brauzerda http://127.0.0.1:8765 ochiladi. Server oynasini ochiq qoldiring.
-4. Noutbuk uyqu rejimiga kirmasin. Ishni tugatgach, server oynasida Ctrl+C bosing.
-5. Python bo‘lmasa, index.html’ni brauzerda oching. GitHub Pages manzili internet orqali ishlaydi.
+The starter curriculum contains **30 editable lessons**: A0 (8), A1 (8), A2 (5), B1 (5), B2 (4). Lessons focus on everyday communication and work/study situations. Each lesson follows five steps:
 
-## O‘quv yo‘li
+1. Listen to an English phrase at 0.75× or 1×, then answer a comprehension question.
+2. Learn a phrase in context, see two examples, complete a blank and arrange words into a sentence.
+3. Read a short dialogue; click a word for a contextual Uzbek hint and browser pronunciation.
+4. Write a response; the app checks minimum length and lesson keywords and compares it with a model.
+5. Speak the target phrase. If browser speech recognition works, the app compares recognised words with the target; otherwise use the self-check option.
 
-- **A0 — Noldan boshlash:** salomlashish, ismni harflab aytish, I am, mamlakat va raqamlar, muloyim iboralar.
-- **A1 — Boshlang‘ich:** tanishuv, kafe, kun tartibi, do‘kon, vaqt va oila.
-- **A2 — Kundalik suhbat:** yo‘l so‘rash, mehmonxona va o‘tgan dam olish haqida gapirish.
-- **B1–B2:** keyingi bosqichlar; darslar hali mavjud emas.
+Each step awards XP when marked complete. Lesson completion averages the five step scores; the next lesson opens at 70% or above. “Barcha darslarni ochish” disables the sequence gate. Daily goals support one or two lessons or 15/30 minutes. Streaks and progress are saved locally.
 
-Har bir dars to‘rt qadamdan tuzilgan: inglizcha gapni tinglash va tushunish savoli; qisqa matnni o‘qish; o‘z javobini yozib namunaga solishtirish; ovoz chiqarib javob berish. Darsni tugallangan deb belgilashdan oldin to‘rtta mashqni bajarish kerak. O‘qish va gapirish bosqichlari o‘quvchining o‘zi belgilaydigan mashqlar; tizim ularni avtomatik baholamaydi.
+## Vocabulary review
 
-## Lug‘at
+Completing a lesson’s phrase-building step adds its phrase to the flashcard review queue. Personal phrases can also be added (up to 10 per day). After revealing the meaning and example, choose **Qiyin (1 kun)**, **Yaxshi (3 kun)** or **Oson (7 kun)**. Only items due today appear in the review queue.
 
-Har bir so‘zga ma’no, misol gap, daraja, mavzu va xotira bog‘lanishi qo‘shiladi. Kuniga 10 tagacha yangi so‘z kiritish mumkin. Takrorlash oralig‘i 1, 3, 7, 14 va 30 kun; eslay olmagan so‘z ertangi takrorlashga qaytadi. So‘z kartalari shu brauzerda saqlanadi.
+## Add, edit and move lessons
 
-## Darslarni kodsiz boshqarish
+Use **Darslarni boshqarish** to create, edit or delete lessons without changing code. The editor covers lesson text, quiz answers, examples, writing keywords, speaking target and sentence-building data. Export the browser data as JSON before moving it to another browser/device; then import the backup there.
 
-Darslarni boshqarish bo‘limida dars qo‘shish, tahrirlash va o‘chirish mumkin. Dars nomi, daraja, bo‘lim, mavzu, tinglash iborasi, savol, javoblar, o‘qish matni, yozish vazifasi va gapirish topshirig‘i tahrirlanadi. JSON orqali zaxiralash va yuklash mavjud. Admin panel hozircha login bilan himoyalanmagan va darslar faqat shu brauzerda saqlanadi.
+## Run on Windows 11
 
-## Texnik imkoniyatlar va chegaralar
+1. Extract the ZIP into a folder.
+2. If Python is installed, double-click `START-WINDOWS.bat`.
+3. Open `http://127.0.0.1:8765`. Keep the command window open while using the local server.
+4. The public GitHub Pages version works online without keeping the laptop awake. Local progress stays in that browser profile.
 
-- HTML, CSS va JavaScript; ma’lumotlar localStorage’da saqlanadi, qurilmalar o‘rtasida sinxronlanmaydi.
-- Inglizcha matnni ovoz chiqarish brauzerning SpeechSynthesis funksiyasiga bog‘liq.
-- Mikrofondan matnga aylantirish brauzer qo‘llab-quvvatlasa va foydalanuvchi ruxsat bersa ishlaydi. Chiqqan matn talaffuz balli yoki AI fikri hisoblanmaydi.
-- AI suhbat, avtomatik talaffuz tahlili, diagnostika testi va video darslar hali qo‘shilmagan.
+## Browser support and honest limits
 
-## Mahsulot tahlili
+- `speechSynthesis` depends on voices installed by the browser/OS. The voice menu requests US or UK English; actual voice availability varies.
+- Microphone speech recognition is optional, requires permission, a supported browser and a secure context (HTTPS or localhost). It may send audio to the browser vendor's recognition service.
+- The displayed speaking percentage is a comparison of recognised words, not phoneme, accent, fluency or CEFR assessment. Speech-to-text can be inaccurate. Self-check is self-reported.
+- Word lookup is an offline starter glossary plus lesson context. It is not a complete dictionary.
+- Data lives in `localStorage`: it does not sync across devices or recover after browser data is cleared. JSON backup is the portable copy. The admin editor is not password protected; do not put sensitive/private content in it.
+- This is an MVP curriculum, not a guarantee of fluency or a complete CEFR certification course. No AI tutor, video library, accounts or cross-device sync are included.
 
-O‘quv oqimi va keyingi bosqichlar LEARNING-DESIGN.md faylida yozilgan. U Duolingo, Busuu, British Council, Babbel, ELSA va Anki’ning ommaviy tavsiflaridan olingan mahsulot tamoyillarini ajratadi; ularning dizayni yoki matni ko‘chirilmagan.
+## Project files
+
+- `index.html` — lesson dashboard, editor and lesson experience.
+- `curriculum.js` — editable default lesson data.
+- `app.js` — progress, scoring, speech controls, editor and local backup.
+- `style.css` — responsive interface and lesson states.
+- `vocabulary.html`, `vocabulary.js`, `vocabulary.css` — flashcards and review schedule.
+- `LEARNING-DESIGN.md` — product analysis and lesson architecture.

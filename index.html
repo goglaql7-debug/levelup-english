@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#183f37">
+  <title>LEVELUP ENGLISH</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><a class="brand" href="#">LEVELUP <span>ENGLISH</span></a><nav><a class="navlink active" href="index.html">Darslar</a><a class="navlink" href="vocabulary.html">Lug‘at</a><button id="admin-toggle" class="quiet">Darslarni boshqarish</button></nav></header>
+<main>
+  <section class="hero"><p class="eyebrow">LEARN ENGLISH. SPEAK IN REAL LIFE. LEVEL UP.</p><h1>Inglizchani o‘rgan.<br><em>Hayotda gapir.</em></h1><p>Har kuni ozgina tingla, tushun va ovoz chiqarib gapir.</p><div class="stats"><div><b id="progress-count">0</b><small> dars tugallandi</small></div><div><b id="streak-count">0</b><small> kunlik ketma-ketlik</small></div></div></section>
+  <section id="learn-view"><div class="section-head"><div><p class="eyebrow">SENING YO‘LING</p><h2>Darslar</h2></div><span id="lesson-total"></span></div><div id="lesson-list" class="lesson-grid"></div></section>
+  <section id="lesson-view" class="hidden"></section>
+  <section id="admin-view" class="hidden"><div class="section-head"><div><p class="eyebrow">KODGA TEGMASDAN</p><h2>Darslar boshqaruvi</h2></div><button id="new-lesson" class="primary">+ Yangi dars</button></div><div class="admin-layout"><div id="admin-list" class="admin-list"></div><form id="lesson-form" class="card form">
+    <input type="hidden" id="lesson-id"><label>Dars nomi<input id="title" required maxlength="80" placeholder="Masalan: O‘zingni tanishtir"></label>
+    <div class="two"><label>Daraja<select id="level"><option>A1</option><option>A2</option><option>B1</option><option>B2</option></select></label><label>Mavzu<input id="topic" required maxlength="50" placeholder="Tanishuv"></label></div>
+    <label>Inglizcha ibora<input id="phrase" required maxlength="180" placeholder="Hi, I'm Sam. Nice to meet you!"></label><label>O‘zbekcha ma’nosi<input id="translation" required maxlength="180"></label>
+    <label>Tinglash savoli<input id="question" required maxlength="180"></label><label>Javob variantlari (har qatorda bittadan)<textarea id="options" required rows="3"></textarea></label>
+    <label>To‘g‘ri javob varianti raqami<input id="answer" type="number" required min="1" value="1"><small>1 dan boshlab sanaladi.</small></label>
+    <label>Gapirish mashqi<input id="prompt" required maxlength="220" placeholder="O‘zingni ingliz tilida tanishtir."></label><label>Namunaviy javob<input id="model" required maxlength="300"></label>
+    <div class="row"><button class="primary" type="submit">Saqlash</button><button id="cancel-edit" type="button">Bekor qilish</button><button id="delete-lesson" class="danger hidden" type="button">Darsni o‘chirish</button></div><p id="form-message" aria-live="polite"></p>
+  </form></div><div class="backup"><button id="export-data">Darslarni faylga saqlash</button><label class="import">JSON fayldan yuklash<input id="import-data" type="file" accept="application/json"></label><small>Bu brauzerdagi darslar va natijalar ushbu qurilmada saqlanadi.</small></div></section>
+</main><footer>LEVELUP ENGLISH <span>·</span> Bir darsdan boshlagin.</footer>
+<script src="app.js"></script>
+</body></html>

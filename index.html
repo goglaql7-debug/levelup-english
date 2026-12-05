@@ -5,13 +5,14 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#13233f">
   <title>LEVELUP ENGLISH</title>
-  <link rel="stylesheet" href="style.css?v=3">
+  <link rel="stylesheet" href="style.css?v=4">
 </head>
 <body>
 <header class="top"><a class="brand" href="#"><span class="brand-mark">L</span><span class="brand-name">LEVELUP <b>ENGLISH</b><small>PERSONAL LEARNING</small></span></a><nav><a class="navlink active" href="index.html">Darslar</a><a class="navlink" href="vocabulary.html">Lug‘at</a><button id="admin-toggle" class="quiet">Darslarni boshqarish <span aria-hidden="true">→</span></button></nav></header>
 <main>
   <section class="hero"><div class="hero-copy"><p class="eyebrow">SHAXSIY INGLIZ TILI DASTURI <span>·</span> A0 DAN BOSHLAB</p><h1>Bugungi mashg‘ulotni<br><em>davom ettiring.</em></h1><p>Avval tinglab tushuning, keyin yangi iborani real vaziyatda ishlatib ko‘ring.</p><div class="hero-actions"><a class="hero-button" href="#learn-view">Darsni boshlash <span>→</span></a><a class="hero-link" href="vocabulary.html">Lug‘atni takrorlash</a></div></div><aside class="hero-progress"><span class="progress-label">O‘QUV FAOLLIGI</span><div class="stats"><div><b id="progress-count">0</b><small>Tugallangan dars</small></div><div><b id="streak-count">0</b><small>Kunlik ketma-ketlik</small></div></div><div class="hero-note"><span class="status-dot"></span> Har kuni oz-ozdan, muntazam</div></aside></section>
   <section class="overview-grid"><a class="overview-card" href="#learn-view"><span class="overview-icon">01</span><div><strong>O‘quv yo‘li</strong><small>Daraja va mavzu bo‘yicha darslar</small></div><span>→</span></a><a class="overview-card" href="vocabulary.html"><span class="overview-icon">02</span><div><strong>So‘z boyligi</strong><small>Gap ichida o‘rganish va takrorlash</small></div><span>→</span></a><a class="overview-card" href="#learn-view"><span class="overview-icon">03</span><div><strong>Gapirish amaliyoti</strong><small>Javobni ovoz chiqarib mashq qilish</small></div><span>→</span></a></section>
+  <section class="skill-overview"><div class="section-head"><div><p class="eyebrow">MUVOZANATLI RIVOJLANISH</p><h2>To‘rtta ko‘nikma</h2></div><span>Har bir darsda mashq qilinadi</span></div><div id="skill-progress" class="skill-grid"></div></section>
   <section class="course-map"><div class="section-head"><div><p class="eyebrow">BOSQICHMA-BOSQICH</p><h2>O‘quv yo‘li</h2></div><span>Avval asoslar, keyin erkin suhbat</span></div><div class="levels" id="levels"></div></section>
   <section id="learn-view"><div class="section-head"><div><p class="eyebrow">BUGUNGI MASHG‘ULOT</p><h2>Darslar</h2></div><span id="lesson-total"></span></div><div id="lesson-list" class="lesson-grid"></div></section>
   <section id="lesson-view" class="hidden"></section>
@@ -21,9 +22,10 @@
     <label>Inglizcha ibora<input id="phrase" required maxlength="180" placeholder="Hi, I'm Sam. Nice to meet you!"></label><label>O‘zbekcha ma’nosi<input id="translation" required maxlength="180"></label>
     <label>Tinglash savoli<input id="question" required maxlength="180"></label><label>Javob variantlari (har qatorda bittadan)<textarea id="options" required rows="3"></textarea></label>
     <label>To‘g‘ri javob varianti raqami<input id="answer" type="number" required min="1" value="1"><small>1 dan boshlab sanaladi.</small></label>
-    <label>Gapirish mashqi<input id="prompt" required maxlength="220" placeholder="O‘zingni ingliz tilida tanishtir."></label><label>Namunaviy javob<input id="model" required maxlength="300"></label>
+    <label>O‘qish uchun qisqa matn<textarea id="read-text" rows="3" maxlength="500" placeholder="Qisqa dialog yoki matn"></textarea></label><label>Yozish topshirig‘i<input id="write-prompt" maxlength="220" placeholder="O‘zing haqingda ikki gap yoz"></label><label>Yozish uchun namuna<input id="write-model" maxlength="300" placeholder="I am a student. I study accounting."></label>
+    <label>Gapirish mashqi<input id="prompt" required maxlength="220" placeholder="O‘zingni ingliz tilida tanishtir."></label><label>Gapirish namuna javobi<input id="model" required maxlength="300"></label>
     <div class="row"><button class="primary" type="submit">Saqlash</button><button id="cancel-edit" type="button">Bekor qilish</button><button id="delete-lesson" class="danger hidden" type="button">Darsni o‘chirish</button></div><p id="form-message" aria-live="polite"></p>
   </form></div><div class="backup"><button id="export-data">Darslarni faylga saqlash</button><label class="import">JSON fayldan yuklash<input id="import-data" type="file" accept="application/json"></label><small>Bu brauzerdagi darslar va natijalar ushbu qurilmada saqlanadi.</small></div></section>
 </main><footer>LEVELUP ENGLISH <span>·</span> Bir darsdan boshlagin.</footer>
-<script src="app.js?v=3"></script>
+<script src="app.js?v=4"></script>
 </body></html>

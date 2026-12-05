@@ -1,40 +1,43 @@
-# LEVELUP ENGLISH — o‘quv dizayni
+# LEVELUP ENGLISH — learning design
 
-## Ko‘rilgan mahsulotlardan olingan tamoyillar
+## Product patterns reviewed
 
-| Mahsulot | Foydali tamoyil | LEVELUP’da qo‘llanishi |
+| Product | Pattern | How it informs this MVP |
 |---|---|---|
-| Duolingo | Alohida so‘z ro‘yxati o‘rniga muloqot maqsadlari bo‘yicha ketma-ket unitlar; dars ichida tinglash, o‘qish, yozish, gapirish va qayta mashq. | A0–A2 yo‘li, kundalik vaziyatlarga bo‘lingan unitlar va bitta dars ichidagi mashq sikli. |
-| Busuu | CEFR darajasi, aniq vaziyat mavzusi, yozma va og‘zaki javob. | A0–A2 bosqichlari, kafe/do‘kon/safar mavzulari, o‘quvchining yozuvi va ovoz chiqarib javobi. |
-| British Council LearnEnglish | Har bir CEFR darajasini “nima qila oladi?” mezoni bilan izohlash; to‘rtta ko‘nikmani alohida rivojlantirish. | O‘quv yo‘li va ko‘nikmalar ko‘rsatkichi. Keyingi kontent daraja bo‘yicha aniq natijaga bog‘lanadi. |
-| Babbel | Hayotiy dialog, grammatika va iborani kontekstda berish; o‘rganilgan narsani dars oxirida takrorlash. | Darslar suhbat bilan boshlanadi; tarjima va namuna gap muloqot vazifasiga biriktiriladi. |
-| ELSA Speak | Talaffuzni maxsus mashq qilish va aniq fikr-mulohaza. | Hozircha mikrofondan olingan matn ko‘rsatiladi; avtomatik talaffuz bahosi yo‘q. Keyingi versiyada faqat ishonchli nutq tahlili ulanganda shu va’da beriladi. |
-| Anki / FSRS | Takrorlash vaqtini xotirada saqlanish ehtimoliga moslashtirish. | MVP’da foydalanuvchi so‘ragan 1–3–7–14–30 jadvali bor. Keyingi takomillashtirishda “oson / qiyin / eslay olmadim” bahosiga qarab interval moslashtiriladi. |
+| Duolingo | Communication goals, short practice units and integrated skills | Lessons target a real situation and end with a learner output. |
+| Busuu | Topic-based CEFR-aligned paths and written/spoken practice | Lessons are grouped A0–B2 and cover everyday, study and work situations. |
+| British Council LearnEnglish | Clear CEFR progression and separate skill practice | Level map plus listening, vocabulary, reading, writing and speaking indicators. |
+| Babbel | Contextual dialogue, phrases and guided review | Each lesson teaches a reusable lexical chunk, examples and a short dialogue. |
+| ELSA Speak | Focused pronunciation practice and feedback | Browser speech text is compared to the target, with limitations labelled clearly. It is not presented as phonetic scoring. |
+| Anki / spaced review | Retrieve first, then schedule another retrieval | Flashcards ask the learner to recall the meaning before revealing it, then schedule 1/3/7 days. |
 
-## Bitta darsning o‘quv sikli
+The interface and course content are original; the products above inform learning patterns, not copied screens or lesson text.
 
-1. **Tinglash:** qisqa inglizcha gapni eshitish, so‘ng mazmun savoliga javob berish.
-2. **O‘qish:** shu vaziyatni ko‘rsatadigan qisqa dialogni ko‘rish va tushunish.
-3. **Yozish:** o‘quvchi o‘z javobini yozib saqlaydi, keyin namunaviy javob bilan solishtiradi.
-4. **Gapirish:** javobni ovoz chiqarib aytadi; brauzerda nutqni matnga aylantirish bo‘lsa, transkriptni ko‘radi.
-5. **Qaytarish:** dars tugagach, lug‘atga so‘z qo‘shib, belgilangan sanalarda takrorlaydi.
+## Five-step lesson cycle
 
-Yozuv va gapirish natijalari hozircha avtomatik baholanmaydi. Mikrofon transkripti talaffuz sifati, grammatika yoki CEFR darajasiga ball bermaydi. Dars yakunidagi tasdiqlash o‘quvchining o‘z mashqini bajarganini belgilaydi.
+1. **Listening and comprehension:** English speech at 0.75× or 1×, followed by a comprehension choice.
+2. **Phrase learning:** a contextual chunk, Uzbek meaning, usage note, two examples, a blank task and a word-order task.
+3. **Micro-reading:** a short dialogue or passage; word buttons expose a glossary/context hint and speech synthesis.
+4. **Guided writing:** a real-life prompt, minimum word count, keyword coverage and side-by-side comparison with a model.
+5. **Speaking:** browser recognition compares the transcript with a target phrase, colours matched/missed words and reports a text-match percentage. A self-check fallback is available. Neither option measures pronunciation quality or fluency.
 
-## Hozirgi MVP ko‘lami
+Each completed step awards score-based XP. A lesson result averages all five steps. The next lesson opens when the previous one is complete with at least 70%. A learner can turn on all lessons for free navigation. Reading completion and fallback speaking are learner-confirmed, so scores are practice indicators rather than independent proficiency results.
 
-- A0: 8 ta namuna dars.
-- A1: 6 ta namuna dars.
-- A2: 3 ta namuna dars.
-- Lug‘at: shaxsiy so‘z qo‘shish, mavzu/daraja bo‘yicha guruhlash, 1/3/7/14/30 kunlik takrorlash.
-- O‘quv natijalari: brauzerning o‘zida, ko‘nikma va dars bo‘yicha.
-- Admin: shu brauzerda darsni kodsiz qo‘shish va tahrirlash.
+## Starter curriculum
 
-## Keyingi qurilish tartibi
+There are 30 authored starter lessons: A0 (8), A1 (8), A2 (5), B1 (5), B2 (4). They cover introductions, requests, cafés, routines, shopping, travel, health, opinions, work experience, problem solving, balanced discussion and negotiation. Lessons are stored in `curriculum.js` as data, not hard-coded interface markup, and the editor can add or change lessons locally.
 
-1. A0 ni fonetika, alifbo, be fe’li, savol/inkor va asosiy kundalik lug‘at bilan to‘liq ketma-ketlikka keltirish.
-2. A1 va A2 uchun har unitga: aniq can-do natija, audio dialog, 6–10 ta mavzuli so‘z, grammatika izohi, o‘qish/yozish/gapirish topshiriqlari va xatolarni qaytarish.
-3. Boshlang‘ich diagnostika bilan o‘quvchiga mos start nuqtasini tanlash.
-4. Qisqa subtitrli va keyin subtitrsiz tinglash materiallari, mualliflik huquqi ruxsat etilgan manbalar bilan.
-5. Sinxronlangan akkaunt/progress va himoyalangan admin serveri.
-6. AI suhbat yoki talaffuz tahlilini faqat maxfiy kalit serverda saqlanib, xizmatning yosh va maxfiylik talablari mos kelganda qo‘shish.
+## Progress and persistence
+
+- Daily goal: one/two lessons or 15/30 minutes.
+- Streak: consecutive local calendar days with learning or review activity.
+- XP: awarded for lesson steps; score upgrades award only the difference, not the full XP again.
+- Vocabulary: course chunks are added to review when their vocabulary step is completed. The learner grades recall as Hard 1 day, Good 3 days, Easy 7 days. Only due cards are queued.
+- Persistence: localStorage only. JSON export/import is the portable backup. There is no account or sync.
+
+## Known constraints and next work
+
+- Browser voices vary by device. Recognition is optional, permission-gated and may rely on browser-vendor speech services over the network.
+- A recognised transcript is not phoneme-level pronunciation assessment. A small offline glossary is not a general-purpose dictionary.
+- Add listening distractors at sentence level, refine keyword matching with feedback the learner can act on, and review all examples with a language teacher before treating this as a complete CEFR syllabus.
+- A protected admin role, progress sync, diagnostics, licensed audio/video and any AI service require a backend and a separate privacy/security design.

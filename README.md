@@ -2,46 +2,40 @@
 
 **Learn English. Speak in Real Life. Level Up.**
 
-Ingliz tilini noldan o‘rganish uchun bosqichma-bosqich tuzilayotgan web-ilova. Sahifada o‘quv yo‘li, darajalar bo‘yicha darslar va alohida lug‘at mashqi bor. Hozirgi versiya ishlaydigan boshlang‘ich MVP. To‘liq kurs va AI murabbiy hali yo‘q.
+O‘zbek tilida tushuntiradigan, ingliz tilini boshidan o‘rganish uchun bosqichma-bosqich web-ilova. Hozirgi GitHub Pages MVP’da A0–A2 bo‘yicha 17 ta tahrirlanadigan namuna dars, to‘rt ko‘nikmali mashq oqimi va alohida lug‘at takrorlash sahifasi bor. B1–B2 xaritada keyingi bosqich sifatida turadi; ularning darslari hali yozilmagan.
 
 ## Windows 11’da ishga tushirish
 
 1. ZIP faylni yuklab, papkaga chiqaring.
 2. Python o‘rnatilgan bo‘lsa, START-WINDOWS.bat faylini ikki marta bosing.
-3. Brauzerda http://127.0.0.1:8765 ochiladi. Qora server oynasini ochiq qoldiring.
-4. Noutbuk uyqu rejimiga kirmasligi kerak. Ishni tugatgach qora oynada Ctrl+C bosing.
-5. Python bo‘lmasa index.html faylini brauzerda bevosita oching. GitHub Pages versiyasi hostingda ochiladi.
+3. Brauzerda http://127.0.0.1:8765 ochiladi. Server oynasini ochiq qoldiring.
+4. Noutbuk uyqu rejimiga kirmasin. Ishni tugatgach, server oynasida Ctrl+C bosing.
+5. Python bo‘lmasa, index.html’ni brauzerda oching. GitHub Pages manzili internet orqali ishlaydi.
 
 ## O‘quv yo‘li
 
-- **A0, Mutlaqo yangi.** Salomlashish, ismini aytish va gapni qayta so‘rash.
-- **A1, Boshlang‘ich.** O‘zi haqida, kafe va kundalik odatlar haqida gapirish.
-- **A2, Oddiy suhbat.** Hozir yo‘l so‘rash mavzusida namuna dars bor.
-- **B1–B2.** Xarita keyingi bosqichlarni ko‘rsatadi. Bu darajalar uchun to‘liq kurs darslari hali tayyor emas.
+- **A0 — Noldan boshlash:** salomlashish, ismni harflab aytish, I am, mamlakat va raqamlar, muloyim iboralar.
+- **A1 — Boshlang‘ich:** tanishuv, kafe, kun tartibi, do‘kon, vaqt va oila.
+- **A2 — Kundalik suhbat:** yo‘l so‘rash, mehmonxona va o‘tgan dam olish haqida gapirish.
+- **B1–B2:** keyingi bosqichlar; darslar hali mavjud emas.
 
-Har bir mavjud darsda inglizcha iborani tinglash, o‘zbekcha ma’nosini o‘rganish, tushunish savoliga javob berish va o‘zi inglizcha aytib ko‘rish mashqi bor.
+Har bir dars to‘rt qadamdan tuzilgan: inglizcha gapni tinglash va tushunish savoli; qisqa matnni o‘qish; o‘z javobini yozib namunaga solishtirish; ovoz chiqarib javob berish. Darsni tugallangan deb belgilashdan oldin to‘rtta mashqni bajarish kerak. O‘qish va gapirish bosqichlari o‘quvchining o‘zi belgilaydigan mashqlar; tizim ularni avtomatik baholamaydi.
 
 ## Lug‘at
 
-Har bir so‘zga inglizcha so‘z, ma’no, misol gap, daraja, mavzu va xotira bog‘lanishini kiritish mumkin. Kuniga 10 tagacha yangi so‘z qo‘shiladi. Avval so‘zni eslab ko‘rib, keyin javob tekshiriladi. “Esladim” deb belgilansa, 1, 3, 7, 14 va 30 kundan so‘ng qaytariladi. “Eslay olmadim” deb belgilansa, ertaga yana chiqadi. So‘zlar hozircha ishlatilayotgan brauzerda saqlanadi.
+Har bir so‘zga ma’no, misol gap, daraja, mavzu va xotira bog‘lanishi qo‘shiladi. Kuniga 10 tagacha yangi so‘z kiritish mumkin. Takrorlash oralig‘i 1, 3, 7, 14 va 30 kun; eslay olmagan so‘z ertangi takrorlashga qaytadi. So‘z kartalari shu brauzerda saqlanadi.
 
-## Darslarni boshqarish
+## Darslarni kodsiz boshqarish
 
-Darslarni sayt ichidagi **Darslarni boshqarish** bo‘limidan kod yozmasdan qo‘shish, tahrirlash va o‘chirish mumkin. Daraja, bo‘lim, mavzu, tinglash iborasi, tarjima, savol, javob variantlari va gapirish mashqi kiritiladi. Admin bo‘limi login bilan himoyalanmagan, ommaviy boshqaruv uchun server va admin hisobi kerak bo‘ladi.
+Darslarni boshqarish bo‘limida dars qo‘shish, tahrirlash va o‘chirish mumkin. Dars nomi, daraja, bo‘lim, mavzu, tinglash iborasi, savol, javoblar, o‘qish matni, yozish vazifasi va gapirish topshirig‘i tahrirlanadi. JSON orqali zaxiralash va yuklash mavjud. Admin panel hozircha login bilan himoyalanmagan va darslar faqat shu brauzerda saqlanadi.
 
 ## Texnik imkoniyatlar va chegaralar
 
-- HTML, CSS va JavaScript, hostingda brauzer orqali ishlaydi.
-- Inglizcha namuna matnni brauzer ovozi o‘qiydi.
-- Mikrofon orqali nutqni matnga aylantirish brauzer qo‘llab-quvvatlashi va mikrofon ruxsatiga bog‘liq.
-- Progress va lug‘at localStorage’da. Boshqa qurilmaga o‘z-o‘zidan o‘tmaydi.
-- Hozir haqiqiy AI ulanmadi. API kalitni brauzer kodida saqlash xavfli. AI qo‘shish uchun maxfiy kalit serverda saqlanishi kerak. Ilova o‘smirlar foydalanishi mumkin bo‘lgani sababli, AI xizmatining yosh bo‘yicha shartlarini avval tekshiramiz.
+- HTML, CSS va JavaScript; ma’lumotlar localStorage’da saqlanadi, qurilmalar o‘rtasida sinxronlanmaydi.
+- Inglizcha matnni ovoz chiqarish brauzerning SpeechSynthesis funksiyasiga bog‘liq.
+- Mikrofondan matnga aylantirish brauzer qo‘llab-quvvatlasa va foydalanuvchi ruxsat bersa ishlaydi. Chiqqan matn talaffuz balli yoki AI fikri hisoblanmaydi.
+- AI suhbat, avtomatik talaffuz tahlili, diagnostika testi va video darslar hali qo‘shilmagan.
 
-## Keyingi o‘quv bosqichlari
+## Mahsulot tahlili
 
-1. A0–A1 bo‘yicha darslarni izchil ko‘paytirish.
-2. Har bir darsga yangi so‘zlar, audio, savol va gapirish vazifalarini tahrirlanadigan shaklda bog‘lash.
-3. Tinglash, o‘qish, yozish va gapirish mashqlarini alohida yo‘nalishlarga ajratish.
-4. Natijalarni ko‘nikmalar bo‘yicha ko‘rsatish va xatolarni takrorlash.
-5. Qisqa videoni avval subtitr bilan, keyin subtitrsiz tushunishni mashq qilish.
-6. Foydalanuvchi hisobi, qurilmalararo sinxronlash va xavfsiz admin serverini qo‘shish.
+O‘quv oqimi va keyingi bosqichlar LEARNING-DESIGN.md faylida yozilgan. U Duolingo, Busuu, British Council, Babbel, ELSA va Anki’ning ommaviy tavsiflaridan olingan mahsulot tamoyillarini ajratadi; ularning dizayni yoki matni ko‘chirilmagan.

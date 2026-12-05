@@ -38,6 +38,7 @@ Brauzer Speech Recognition’ni qo‘llab, mikrofonga ruxsat berilgandagina nutq
 
 Bu repo statik HTML/CSS/JavaScript ilova. GitHub Pages’da joylangach, havola orqali ochiladi. Hozirgi saqlash usuli har bir brauzerda alohida. Foydalanuvchi hisobi, qurilmalararo ma’lumot sinxronlashuvi va haqiqiy AI suhbat murabbiyi uchun backend server kerak.
 
-## Курс бүтээх чиглэл
+## Kursni tuzish yo‘nalishi
 
 Avval harflar, tovushlar, salomlashish va tanishuv. Keyin kundalik savollar, kafe, transport va xarid. So‘ng uzunroq suhbat va fikr bildirish. Keyin qisqa videoni, asta-sekin subtitrsiz tushunishni mashq qilamiz. Har bir mashq tinglash, anglash, javob berish va mustaqil gapirishni bog‘laydi. O‘rganish muddatini kafolatlab bo‘lmaydi, natija muntazam mashqqa bog‘liq.
+

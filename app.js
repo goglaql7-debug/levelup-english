@@ -35,6 +35,16 @@ for (const seed of starterLessons) {
   }
 }
 data.lessons = data.lessons.filter(l=>l && l.id && l.title && Array.isArray(l.options));
+// Keep progress from the earlier MVP when its lesson has a direct successor here.
+const legacyLessonMap={'a0-greeting':'a0-hello','a0-spell-name':'a0-spell','a0-country':'a0-where','a1-shopping':'a1-shop','a2-directions':'a1-directions','a2-weekend':'a1-weekend'};
+for(const [oldId,newId] of Object.entries(legacyLessonMap)){
+  if(!data.lessons.some(l=>l.id===newId))continue;
+  if(data.done.includes(oldId)){data.done=data.done.filter(id=>id!==oldId);if(!data.done.includes(newId))data.done.push(newId)}
+  for(const key of Object.keys(SKILLS))if(data.skillDone[key].includes(oldId)){data.skillDone[key]=data.skillDone[key].filter(id=>id!==oldId);if(!data.skillDone[key].includes(newId))data.skillDone[key].push(newId)}
+  if(data.writing[oldId]&&!data.writing[newId])data.writing[newId]=data.writing[oldId];
+  if(data.results[oldId]&&!data.results[newId])data.results[newId]=data.results[oldId];
+}
+for(const id of data.done){if(!data.results[id]){const stages={};for(const key of Object.keys(SKILLS))if(data.skillDone[key].includes(id))stages[key]={complete:true,score:80,xp:0,legacy:true};data.results[id]={score:80,xp:0,stages,learnedWords:[],date:data.days.at(-1)||''}}}
 data.contentVersion=5;
 const save=()=>{try{localStorage.setItem(STORAGE_KEY,JSON.stringify(data))}catch{const msg=$('form-message');if(msg)msg.textContent='Brauzer xotirasi to‘ldi. JSON zaxira faylini yuklab oling.'}};
 save();
